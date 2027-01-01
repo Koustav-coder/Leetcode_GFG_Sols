@@ -127,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Koustav-coder/Leetcode_GFG_Sols/tree/master/0278-first-bad-version) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Koustav-coder/Leetcode_GFG_Sols/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Sorting
 |  |
@@ -156,4 +157,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/Koustav-coder/Leetcode_GFG_Sols/tree/master/3364-minimum-positive-sum-subarray) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Koustav-coder/Leetcode_GFG_Sols/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
